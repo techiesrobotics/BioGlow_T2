@@ -8,13 +8,13 @@ hub = PrimeHub()
 
 from setup import*
 
-SetSpeed(90)
+SetSpeed(100)
 StraightAcceleration(75)
-TurnRate(140)
+TurnRate(30)
 
-MoveForward(133)
-right_small_motor.run_angle(45,-45)
-MoveBackward(135)
-
-
-
+MoveForward(128)
+right_small_motor.run_angle(50,-40)
+SetSpeed(100)
+StraightAcceleration(100)
+wait(100)
+MoveBackward(150)
