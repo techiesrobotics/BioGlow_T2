@@ -8,8 +8,9 @@ hub = PrimeHub()
 
 from setup import*
 
-SetSpeed(200)
+SetSpeed(140)
 TurnRate(200)
+print(drive_base.settings())
 right_small_motor.control.limits(acceleration=10000)
 MoveForward(259)
 TurnRight(0.15)
@@ -25,4 +26,6 @@ wait(900)
 right_small_motor.run_angle(7000,-140)
 TurnRight(4)
 MoveBackward(255)
+
+
 
